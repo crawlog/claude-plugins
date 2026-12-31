@@ -7,7 +7,7 @@ Shop at a [Storeware](https://storeware.ai) shop by talking to Claude. Say what 
 In Claude Code:
 
 ```bash
-claude plugin marketplace add storeware-ai/claude-plugins
+claude plugin marketplace add crawlog/claude-plugins
 ```
 
 ```bash

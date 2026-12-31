@@ -11,7 +11,7 @@
 
 # Storeware plugins for Claude
 
-[Storeware](https://storeware.ai)'s own plugins for Claude.
+[Storeware](https://storeware.ai)'s own plugins for Claude. Crawlog LLC is the company that makes Storeware.
 
 | Plugin                                       | For         | What it does                                                                                            |
 | -------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------------- |
@@ -24,7 +24,7 @@
 In Claude Code, add this repository once:
 
 ```bash
-claude plugin marketplace add storeware-ai/claude-plugins
+claude plugin marketplace add crawlog/claude-plugins
 ```
 
 Then install the one you want:

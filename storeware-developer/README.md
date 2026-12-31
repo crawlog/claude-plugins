@@ -7,7 +7,7 @@ Build [Storeware](https://storeware.ai) apps and themes with Claude. It reads th
 You need Node 20 or later. In Claude Code:
 
 ```bash
-claude plugin marketplace add storeware-ai/claude-plugins
+claude plugin marketplace add crawlog/claude-plugins
 ```
 
 ```bash
