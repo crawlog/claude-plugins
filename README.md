@@ -15,7 +15,7 @@
 
 | Plugin                                       | For         | What it does                                                                                            |
 | -------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------------- |
-| [`storeware`](storeware)                     | Shop owners | Run your shop: what needs doing today, better product pages, being found, offers, and setting a shop up |
+| [`storeware-merchant`](storeware-merchant)   | Shop owners | Run your shop: what needs doing today, better product pages, being found, offers, and setting a shop up |
 | [`storeware-developer`](storeware-developer) | Developers  | Build apps and themes: the docs, a development store, test orders, the review checks and releases       |
 | [`storeware-shopping`](storeware-shopping)   | Shoppers    | Shop at a Storeware shop: search, compare, ask about delivery and returns, and get a basket link        |
 
@@ -30,7 +30,7 @@ claude plugin marketplace add storeware-ai/claude-plugins
 Then install the one you want:
 
 ```bash
-claude plugin install storeware@storeware
+claude plugin install storeware-merchant@storeware
 ```
 
 ```bash

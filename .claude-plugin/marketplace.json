@@ -1,16 +1,19 @@
 {
   "name": "storeware",
   "owner": {
-    "name": "Storeware",
+    "name": "Storeware AI",
     "url": "https://storeware.ai"
   },
   "metadata": {
     "description": "Storeware's own plugins for Claude: run a shop, build apps and themes, and shop."
   },
+  "renames": {
+    "storeware": "storeware-merchant"
+  },
   "plugins": [
     {
-      "name": "storeware",
-      "source": "./storeware",
+      "name": "storeware-merchant",
+      "source": "./storeware-merchant",
       "description": "Run your Storeware shop from Claude: what needs doing today, better product pages, being found, offers, and setting a shop up."
     },
     {

@@ -11,7 +11,7 @@ claude plugin marketplace add storeware-ai/claude-plugins
 ```
 
 ```bash
-claude plugin install storeware@storeware
+claude plugin install storeware-merchant@storeware
 ```
 
 Then type `/mcp`, choose `storeware` and sign in. You pick the shop, and whether Claude may change things. When that is off, Claude can only read and suggest.
