@@ -2,7 +2,7 @@
   "mcpServers": {
     "storeware-developer": {
       "command": "npx",
-      "args": ["-y", "@storeware/cli", "mcp"]
+      "args": ["-y", "@storeware/cli@1.2.1", "mcp"]
     }
   }
 }

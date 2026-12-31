@@ -1,0 +1,15 @@
+{
+  "name": "storeware-shopping",
+  "displayName": "Storeware Shopping",
+  "version": "1.0.0",
+  "description": "Shop at any Storeware shop with Claude: search it, compare products, ask about delivery and returns, and get a basket link to pay at the shop.",
+  "author": {
+    "name": "Storeware",
+    "url": "https://storeware.ai"
+  },
+  "homepage": "https://github.com/storeware-ai/claude-plugins/tree/main/storeware-shopping",
+  "repository": "https://github.com/storeware-ai/claude-plugins",
+  "privacyPolicyUrl": "https://storeware.ai/legal/privacy",
+  "license": "Apache-2.0",
+  "keywords": ["storeware", "shopping", "products", "compare"]
+}

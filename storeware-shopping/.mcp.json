@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "storeware-shopping": {
+      "type": "http",
+      "url": "https://api.storeware.ai/shopping/mcp"
+    }
+  }
+}

@@ -14,8 +14,8 @@ If a tool says it needs a sign-in, ask the person to run `npx @storeware/cli log
 ## Steps
 
 1. Call `validate` and fix what it lists.
-2. If there is no development store, call `store_create`.
-3. The person runs the app in their own terminal and leaves it running: `npx @storeware/cli app dev -- npm run dev`. It opens a tunnel, installs the app on the store, and prints a link to its home. A hosted app has no local server, so it is sent with a release instead. See the `ship-app` skill.
+2. Settle which development store to use. `npx @storeware/cli store list` shows them, and `store_create` makes one when there is none. Pass its handle as `store` in every call below, or the call goes to the newest one, which may hold other work.
+3. The person runs the app in their own terminal and leaves it running: `npx @storeware/cli app dev --store <handle> -- npm run dev`. It opens a tunnel, installs the app on the store, and prints a link to its home. A hosted app has no local server, so it is sent with a release instead. See the `ship-app` skill.
 4. Ask the person to open that link once, and wait until they have. Opening it hands the app this store's keys. Until then it can answer every event with 401.
 5. Call `store_seed` for sample products and customers. Adding none means the store already has them.
 6. Call `test_order`. Set `paid` to follow it with a paid event, or set `pay` to try how a payment can end: `approve`, `decline`, `needs_action` or `error`.

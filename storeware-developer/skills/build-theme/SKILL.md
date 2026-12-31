@@ -9,7 +9,7 @@ A theme is data, not code. `theme.json` holds colours, type and an ordered list 
 
 ## Look things up
 
-Call `search_docs` for "theme reference", then `read_docs_page`, for the bands, settings and tokens a file may use. A name that is not in the reference is refused.
+Call `read_docs_page` for `/themes/reference/sections` and `/themes/reference/tokens`, the bands, settings and tokens a file may use. Use `search_docs` for anything else. A name that is not in the reference is refused.
 
 ## Steps
 

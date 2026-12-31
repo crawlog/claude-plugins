@@ -1,8 +1,11 @@
 {
   "name": "storeware",
-  "owner": { "name": "Storeware", "url": "https://storeware.ai" },
+  "owner": {
+    "name": "Storeware",
+    "url": "https://storeware.ai"
+  },
   "metadata": {
-    "description": "Storeware's own plugins for Claude: run a shop, and build apps and themes."
+    "description": "Storeware's own plugins for Claude: run a shop, build apps and themes, and shop."
   },
   "plugins": [
     {
@@ -14,6 +17,11 @@
       "name": "storeware-developer",
       "source": "./storeware-developer",
       "description": "Build Storeware apps and themes with Claude: the docs, a development store, test orders, the review checks and releases."
+    },
+    {
+      "name": "storeware-shopping",
+      "source": "./storeware-shopping",
+      "description": "Shop at any Storeware shop with Claude: search it, compare products, ask about delivery and returns, and get a basket link to pay at the shop."
     }
   ]
 }

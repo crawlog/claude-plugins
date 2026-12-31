@@ -17,6 +17,7 @@
 | -------------------------------------------- | ----------- | ------------------------------------------------------------------------------------------------------- |
 | [`storeware`](storeware)                     | Shop owners | Run your shop: what needs doing today, better product pages, being found, offers, and setting a shop up |
 | [`storeware-developer`](storeware-developer) | Developers  | Build apps and themes: the docs, a development store, test orders, the review checks and releases       |
+| [`storeware-shopping`](storeware-shopping)   | Shoppers    | Shop at a Storeware shop: search, compare, ask about delivery and returns, and get a basket link        |
 
 ## Install
 
@@ -34,6 +35,10 @@ claude plugin install storeware@storeware
 
 ```bash
 claude plugin install storeware-developer@storeware
+```
+
+```bash
+claude plugin install storeware-shopping@storeware
 ```
 
 Each plugin is a folder of plain text: a few instructions for Claude and the address of a Storeware server. No plugin here runs hooks.
