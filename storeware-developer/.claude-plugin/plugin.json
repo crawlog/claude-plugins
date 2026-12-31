@@ -1,0 +1,12 @@
+{
+  "name": "storeware-developer",
+  "displayName": "Storeware for developers",
+  "version": "1.0.0",
+  "description": "Build Storeware apps and themes with Claude: the docs, a development store, test orders, the review checks and releases.",
+  "author": { "name": "Storeware", "url": "https://storeware.ai" },
+  "homepage": "https://storeware.ai/docs/cli/mcp",
+  "repository": "https://github.com/storeware-ai/claude-plugins",
+  "privacyPolicyUrl": "https://storeware.ai/legal/privacy",
+  "license": "Apache-2.0",
+  "keywords": ["storeware", "commerce", "apps", "themes", "cli"]
+}
