@@ -20,10 +20,10 @@ There is nothing to sign in to.
 
 Name the shop, and say what you want. To try it, use our demo shop, which takes no real money:
 
-- "At orelle.mystoreware.com, find me a present under £50."
-- "Compare the two you liked best."
+- "At orelle.mystoreware.com, find me a warm jumper under $300."
+- "Compare the two best ones for someone who travels a lot."
 - "How long does delivery take, and can I send it back?"
-- "Two of the first one, please. Give me the link."
+- "Give me a link with the warmer one in my basket, in a medium."
 
 The skill is called `shop`.
 
