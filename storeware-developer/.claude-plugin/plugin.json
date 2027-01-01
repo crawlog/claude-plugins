@@ -1,7 +1,7 @@
 {
   "name": "storeware-developer",
   "displayName": "Storeware for developers",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Build Storeware apps and themes with Claude: the docs, a development store, test orders, the review checks and releases.",
   "author": { "name": "Crawlog LLC", "url": "https://storeware.ai" },
   "homepage": "https://storeware.ai/docs/cli/mcp",
