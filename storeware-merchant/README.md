@@ -2,19 +2,11 @@
 
 Run your [Storeware](https://storeware.ai) shop by talking to Claude. Ask what needs doing today, fix weak product pages, see what shoppers ask for, plan a sale, or set up a new shop.
 
-## Install
+## Get started
 
-In Claude Code:
+How to add the plugin is on [the front page of this repository](https://github.com/crawlog/claude-plugins), and in [our guide to Claude](https://storeware.ai/docs/run-your-shop/use-claude).
 
-```bash
-claude plugin marketplace add crawlog/claude-plugins
-```
-
-```bash
-claude plugin install storeware-merchant@storeware
-```
-
-Then type `/mcp`, choose `storeware` and sign in. You pick the shop, and whether Claude may change things. When that is off, Claude can only read and suggest.
+You then sign in to Storeware and pick the shop, and whether Claude may change things. When that is off, Claude can only read and suggest.
 
 ## What you can ask
 

@@ -1,7 +1,7 @@
 {
   "name": "storeware-shopping",
   "displayName": "Storeware Shopping",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Shop at any Storeware shop with Claude: search it, compare products, ask about delivery and returns, and get a basket link to pay at the shop.",
   "author": {
     "name": "Crawlog LLC",

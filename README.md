@@ -33,6 +33,8 @@ Then install the one you want:
 claude plugin install storeware-merchant@storeware
 ```
 
+After installing this one, type `/mcp`, choose `storeware` and sign in.
+
 ```bash
 claude plugin install storeware-developer@storeware
 ```

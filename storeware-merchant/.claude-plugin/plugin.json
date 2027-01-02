@@ -1,7 +1,7 @@
 {
   "name": "storeware-merchant",
   "displayName": "Storeware for merchants",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Run your Storeware shop from Claude: what needs doing today, better product pages, being found, offers, and setting a shop up.",
   "author": { "name": "Crawlog LLC", "url": "https://storeware.ai" },
   "homepage": "https://storeware.ai/docs/run-your-shop/use-claude",

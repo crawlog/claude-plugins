@@ -2,25 +2,15 @@
 
 Shop at a [Storeware](https://storeware.ai) shop by talking to Claude. Say what you need, see what fits and what does not, ask about delivery and returns, and get a link with your basket ready. You pay on the shop's own site.
 
-## Install
+## Get started
 
-In Claude Code:
-
-```bash
-claude plugin marketplace add crawlog/claude-plugins
-```
-
-```bash
-claude plugin install storeware-shopping@storeware
-```
-
-There is nothing to sign in to.
+How to add the plugin is on [the front page of this repository](https://github.com/crawlog/claude-plugins). There is nothing to sign in to.
 
 ## What you can ask
 
 Name the shop, and say what you want. To try it, use our demo shop, which takes no real money:
 
-- "At orelle.mystoreware.com, find me a warm jumper under $300."
+- "At orelle.mystoreware.com, find me a warm jumper under 300 dollars."
 - "Compare the two best ones for someone who travels a lot."
 - "How long does delivery take, and can I send it back?"
 - "Give me a link with the warmer one in my basket, in a medium."
